@@ -1,0 +1,16 @@
+{
+  "name": "colorconv-cli",
+  "version": "0.1.0",
+  "description": "Convert hex colors to RGB and HSL from the command line.",
+  "type": "module",
+  "bin": {
+    "colorconv": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/color.ts"
+  },
+  "author": "Theo Girard",
+  "license": "MIT"
+}
